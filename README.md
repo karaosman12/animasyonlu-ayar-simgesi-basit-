@@ -1,0 +1,2 @@
+# animasyonlu ayar simgesi(basit)
+
